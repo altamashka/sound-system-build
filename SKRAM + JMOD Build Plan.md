@@ -17,11 +17,11 @@ The designer's layout for **two** JMODs uses two sheets of 12 mm and one sheet o
 
 ### Plywood on hand
 
-On **7 December 2026**, Ben confirmed that the four **1,250 × 1,000 mm** blanks of nominal **12 mm BB/BB birch plywood** from Holz Possling are at home. He paid **€187.50 total** and reports a void-free core. The **18 mm sheet** was already paid for at Alt Makers. See the [wood sourcing review](Wood%20sourcing%20review.md#jmod-plywood-purchased).
+On **7 December 2026**, Ben confirmed that the four **1,250 × 1,000 mm** blanks of nominal **12 mm BB/BB birch plywood** from Holz Possling are at home. He paid **€187.50 total** and reports a void-free core. The **18 mm sheet** was already paid for at Alt Makers and is shared by the Classix III and the JMOD flares. See the [wood sourcing review](Wood%20sourcing%20review.md#jmod-plywood-purchased).
 
 ### Build it
 
-The [JMOD fabrication guide](JMOD%20Fabrication%20Guide.md) explains how to prepare the four blanks at Alt Makers. A check of part dimensions in Fusion found room for all **26 of the 12 mm parts for two JMODs**. Measure the blanks and set up and simulate the new cutting paths before machining. The group still needs to decide how many cabinets to finish and equip in the first stage.
+The four blanks hold all **26 of the 12 mm parts for two JMODs**. The revised toolpaths passed Fusion’s stock simulation at nominal thickness. Use the Fusion file and the stock and fixture checks in the [JMOD fabrication guide](JMOD%20Fabrication%20Guide.md#3-set-up-the-job-in-fusion). The group still needs to decide how many cabinets to finish and equip in the first stage.
 
 1. Use the local `JMOD 2.0 DIY Package` folder for the designer's instructions, cutting files and 3D-print files. The package is not included in GitHub; on another device, get it from the [designer](https://www.jwsound.live/designs/jmod).
 2. Check stock dimensions, actual thickness, machine access and cutter suitability at Alt Makers. Review and simulate the cutting files for the actual machine, then make a test cut on scrap.
@@ -86,7 +86,7 @@ A second JMOD would give us stereo tops; a second SKRAM would add bass capacity.
 ## What we need to do now
 
 1. Agree who is involved, how costs and ownership are shared, and the initial budget.
-2. Measure the four 12 mm blanks and prepare the revised Fusion cutting layout. Check the throat adapter print, workshop access and storage.
+2. Measure the four 12 mm blanks and check the Fusion setups against the actual stock and hold-downs. Check the throat adapter print, workshop access and storage.
 3. Refresh the prices and complete the shopping list, including the amp, cables and measurement kit; bring the full cost to the group before ordering.
 4. Resolve the amplifier processing and protection, then build and check the first JMOD.
 
