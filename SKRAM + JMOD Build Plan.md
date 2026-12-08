@@ -30,6 +30,8 @@ The four blanks hold all **26 of the 12 mm parts for two JMODs**. The revised to
 5. Follow the designer's assembly order. Glue, clamp and seal the joints; keep the horn surfaces smooth and the driver seats airtight. Fit the drivers, matching crossover, connectors and gaskets. Check the wiring and polarity with the power off.
 6. Have an experienced person check the wiring, amplifier settings and driver protection before playing it. Measure and tune the finished cabinet; a microphone alone does not set protection.
 
+Before cutting, confirm that Alt Makers accepts our outside birch and check which cutters the Fab can supply. Use the machine, fixture and scrap checks in the [Fab checklist](JMOD%20Fabrication%20Guide.md#at-the-fab).
+
 ## Sound and amplification
 
 For the planned **bi-amped** setup, one amp channel powers the two 12-inch drivers and a second powers the compression driver through the FB464. The FB464 splits only the compression driver's two sections. We still need electronic processing to divide and tune the sound between the 12-inch drivers and the compression driver. [Designer’s explanation](https://www.diyaudio.com/community/threads/jmod-v2-build-thread.429672/page-6)
